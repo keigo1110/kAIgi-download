@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>kAIgi 0.7.5 - 会議の文字起こし、論文の対訳、Macでの横断検索</title>
+    <title>kAIgi 0.7.6 - 会議の文字起こし、論文の対訳、Macでの横断検索</title>
     <meta
       name="description"
       content="相手と自分の声を録音しながら文字起こし。論文を原文と対訳で読み、Askで会議と資料を探せます。CodexやClaude Codeに頼むと、会議や論文をもとに下書きも作れます。"
@@ -15,7 +15,7 @@
     <meta property="og:site_name" content="kAIgi">
     <meta property="og:locale" content="ja_JP">
     <meta property="og:locale:alternate" content="en_US">
-    <meta property="og:title" content="kAIgi 0.7.5 - Record meetings, read papers, find your sources">
+    <meta property="og:title" content="kAIgi 0.7.6 - Record meetings, read papers, find your sources">
     <meta
       property="og:description"
       content="Transcribe both sides of a call, read papers with a translation, and search meetings and files on your Mac. Ask Codex or Claude Code to draft a plan using those sources."
@@ -29,7 +29,7 @@
     <meta property="og:image:height" content="675">
     <meta property="og:image:alt" content="A humanoid teleoperation paper and its Japanese translation in kAIgi">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="kAIgi 0.7.5 - Record meetings, read papers, find your sources">
+    <meta name="twitter:title" content="kAIgi 0.7.6 - Record meetings, read papers, find your sources">
     <meta
       name="twitter:description"
       content="Transcribe both sides of a call, read papers with a translation, and search meetings and files on your Mac. Ask Codex or Claude Code to draft a plan using those sources."
@@ -57,7 +57,7 @@
         "url": "https://keigo1110.github.io/kAIgi-download/",
         "downloadUrl": "https://github.com/keigo1110/kAIgi-download/releases/latest/download/kAIgi.dmg",
         "image": "https://keigo1110.github.io/kAIgi-download/assets/ogp-product.png?v=20261126e",
-        "softwareVersion": "0.7.5",
+        "softwareVersion": "0.7.6",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -66,7 +66,7 @@
       }
     </script>
   </head>
-  <body data-language="ja" data-title-ja="kAIgi 0.7.5 - 会議の文字起こし、論文の対訳、Macでの横断検索" data-title-en="kAIgi 0.7.5 - Record meetings, read papers, find your sources">
+  <body data-language="ja" data-title-ja="kAIgi 0.7.6 - 会議の文字起こし、論文の対訳、Macでの横断検索" data-title-en="kAIgi 0.7.6 - Record meetings, read papers, find your sources">
     <a class="skip-link" href="#top"><span data-copy="ja">本文へ移動</span><span data-copy="en">Skip to content</span></a>
     <header class="site-header product-header">
       <a class="brand" href="./index.html" aria-label="kAIgi"><img src="./assets/app-icon-180.png" alt="" width="32" height="32"><span>kAIgi</span></a>
@@ -174,8 +174,8 @@
           </div>
           <div class="ask-example">
             <p class="example-name"><span data-copy="ja">Askの使用例</span><span data-copy="en">An example in Ask</span></p>
-            <blockquote><span data-copy="ja">試料Betaって、何度で測ったんだっけ？</span><span data-copy="en">What temperature did we use for sample Beta?</span></blockquote>
-            <p class="sample-answer"><span data-copy="ja">測定表では25 °Cです。</span><span data-copy="en">The measurement sheet lists 25 °C.</span></p>
+            <blockquote><span data-copy="ja">試料Betaの温度を記録した資料はどれ？</span><span data-copy="en">Which file lists the temperature for sample Beta?</span></blockquote>
+            <p class="sample-answer"><span data-copy="ja">measurements.docx</span><span data-copy="en">measurements.docx</span></p>
             <details class="citation">
               <summary><span data-copy="ja">測定表の該当行を見る</span><span data-copy="en">See the row in the measurement sheet</span></summary>
               <div><p class="source-name">measurements.docx</p><p><span data-copy="ja">試料 Beta　電圧 10 mV　温度 25 °C</span><span data-copy="en">Sample Beta · Voltage 10 mV · Temperature 25 °C</span></p></div>
@@ -207,7 +207,7 @@
         <div class="setup-brand"><img src="./assets/app-icon-180.png" width="60" height="60" loading="lazy" alt=""><div><h2 id="setup-title">kAIgi</h2><p class="requirements"><span data-copy="ja">無料 · Apple Silicon搭載のMac、macOS 15以降</span><span data-copy="en">Free for Apple Silicon Macs running macOS 15 or later</span></p></div></div>
         <div class="setup-actions">
           <a class="download-button" href="https://github.com/keigo1110/kAIgi-download/releases/latest/download/kAIgi.dmg"><span data-copy="ja">Mac版をダウンロード</span><span data-copy="en">Download for Mac</span></a>
-          <a class="version" href="./release-notes/v0.7.5.html"><span data-copy="ja">0.7.5 リリースノート</span><span data-copy="en">0.7.5 release notes</span></a>
+          <a class="version" href="./release-notes/v0.7.6.html"><span data-copy="ja">0.7.6 リリースノート</span><span data-copy="en">0.7.6 release notes</span></a>
         </div>
       </section>
       <section class="home-faq" id="help" aria-label="よくある質問" data-label-ja="よくある質問" data-label-en="FAQ">
@@ -223,13 +223,13 @@
           <summary><span data-copy="ja">対応する資料とAIの動作環境</span><span data-copy="en">Supported documents and AI models</span></summary>
           <div>
             <p><span data-copy="ja">ライブラリではPDF、Markdown、HTML、テキストを開けます。接続したフォルダの一覧を更新している間も、資料を開いて読めます。論文は見出しから読みたい節に移れます。</span><span data-copy="en">Library opens PDF, Markdown, HTML, and plain text files, even while the list of connected files is updating. Use a paper’s headings to jump to a section.</span></p>
-            <p><span data-copy="ja">Askと資料への質問は実験的な機能です。「設定」で検証済みのローカルLLMを準備できます。準備していない場合、対応するmacOS 26以降の環境ではAppleのオンデバイスモデルを使います。モデルが使えないときや根拠が足りないときは、関連する資料の候補を表示します。</span><span data-copy="en">Ask and questions about a document are experimental. Set up a verified local language model in Settings. Without one, kAIgi uses Apple’s on-device model on supported systems running macOS 26 or later. If no model is available or the evidence is insufficient, kAIgi shows possible sources.</span></p>
+            <p><span data-copy="ja">Askと資料内の「質問」は実験的な機能です。Askでは、追加モデルなしで言葉や画像、スケッチから資料を探せます。論文や収録の「質問」で回答を生成するには、設定で準備したローカルLLMか、対応するmacOS 26以降の環境で使えるAppleのオンデバイスモデルを利用します。どちらも使えないときは、関連する段落や発話を確認できます。</span><span data-copy="en">Ask and source Questions are experimental. Search in Ask with words, images, or sketches without an additional model. To generate an answer in a paper or recording, Questions uses a local LLM prepared in Settings or Apple’s on-device model on supported Macs running macOS 26 or later. If neither is available, you can still inspect relevant passages or remarks.</span></p>
           </div>
         </details>
         <details>
           <summary><span data-copy="ja">データの扱いと外部への送信</span><span data-copy="en">Data and privacy</span></summary>
           <div>
-            <p><span data-copy="ja">録音、文字起こし、翻訳、Askの回答はMac上で処理します。Askの会話は保存しません。接続したフォルダの資料は元の場所に置いたまま検索できます。</span><span data-copy="en">Recording, transcription, translation, and Ask answers are processed on your Mac. Ask conversations are not saved. Files in connected folders stay in their original location.</span></p>
+            <p><span data-copy="ja">録音、文字起こし、翻訳、Askの検索はMac上で処理します。Askの会話は保存しません。接続したフォルダの資料は元の場所に置いたまま検索できます。</span><span data-copy="en">Recording, transcription, translation, and Ask searches run on your Mac. Ask conversations are not saved. Files in connected folders stay in their original location.</span></p>
             <p><span data-copy="ja">「議論を使う」は初期設定でオフです。オンにすると、簡易マスキングした検索語をDuckDuckGoとWikipediaへ送ります。論文の取得や引用関係の確認には外部の文献サービスを使います。CLIで取り出した内容を外部エージェントに渡す場合、送信先はそのツールの設定に従います。</span><span data-copy="en">Discussion is off by default. Turning it on sends lightly masked search queries to DuckDuckGo and Wikipedia. Looking up papers and citations contacts external literature services. When you pass CLI results to an external agent, that tool’s settings determine where the content is sent.</span></p>
             <a class="text-link" href="./privacy.html"><span data-copy="ja">プライバシーポリシー</span><span data-copy="en">Privacy policy</span><span aria-hidden="true">›</span></a>
           </div>

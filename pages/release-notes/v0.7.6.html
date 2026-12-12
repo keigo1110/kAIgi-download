@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja" data-language="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>kAIgi 0.7.6 - リリースノート</title>
+    <meta name="description" content="Askで画像やスケッチから資料を探せます。論文や収録への質問、録音中断後の文字起こしの復旧も改善しました。">
+    <meta name="robots" content="noindex,follow">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" href="../assets/app-icon-180.png">
+    <script src="../site-preload.js"></script>
+    <link rel="stylesheet" href="../styles.css?v=20261126f">
+    <link rel="stylesheet" href="../feature.styles.css?v=20261126f">
+    <script defer src="../site.js?v=20261126f"></script>
+  </head>
+  <body class="reference-page" data-language="ja" data-title-ja="kAIgi 0.7.6 - リリースノート" data-title-en="kAIgi 0.7.6 - Release notes">
+    <a class="skip-link" href="#main-content"><span data-copy="ja">本文へ移動</span><span data-copy="en">Skip to content</span></a>
+    <header class="site-header product-header">
+      <a class="brand" href="../index.html" aria-label="kAIgi"><img src="../assets/app-icon-180.png" alt="" width="32" height="32"><span>kAIgi</span></a>
+      <nav class="site-nav" aria-label="機能紹介" data-label-ja="機能紹介" data-label-en="Navigation">
+        <a href="../recording.html"><span data-copy="ja">収録</span><span data-copy="en">Recording</span></a>
+        <a href="../reading.html"><span data-copy="ja">論文・資料</span><span data-copy="en">Reading</span></a>
+        <a href="../ask.html">Ask</a>
+        <a href="../ai.html"><span data-copy="ja">AI連携</span><span data-copy="en">AI integrations</span></a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="表示言語" data-label-ja="表示言語" data-label-en="Language">
+          <button type="button" data-language-option="ja" lang="ja" aria-label="JA · 日本語" aria-pressed="true">JA</button>
+          <button type="button" data-language-option="en" lang="en" aria-label="EN · English" aria-pressed="false">EN</button>
+        </div>
+        <a class="header-download" href="https://github.com/keigo1110/kAIgi-download/releases/latest/download/kAIgi.dmg"><span data-copy="ja">ダウンロード</span><span data-copy="en">Download</span></a>
+      </div>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <section class="policy-hero"><div class="narrow">
+        <p class="eyebrow">Version 0.7.6 · Build 66</p>
+        <h1><span data-copy="ja">リリースノート</span><span data-copy="en">Release notes</span></h1>
+      </div></section>
+      <section class="policy-section"><div class="narrow policy-copy">
+        <h2><span data-copy="ja">Askで覚えている図から資料を探す</span><span data-copy="en">Find sources from a remembered figure</span></h2>
+        <p><span data-copy="ja">Askに画像を添付するか、鉛筆ボタンで図を描くと、形の似た図が載っている論文や、接続したフォルダ内の画像を探せます。論文の候補を選ぶと該当ページが開きます。論文の図は、キャプションと位置を特定できたものが検索対象です。画像やスケッチの照合は追加モデルなしでMac上で動作します。</span><span data-copy="en">Attach an image or use the pencil button to sketch a figure in Ask. Search for similar figures in papers or images in folders you have connected. Select a paper result to open the matching page. Paper figures are searchable when kAIgi can identify their caption and location. Image and sketch matching runs on your Mac without an additional model.</span></p>
+      </div></section>
+      <section class="policy-section"><div class="narrow policy-copy">
+        <h2><span data-copy="ja">開いた論文や収録の「質問」で原文を確かめる</span><span data-copy="en">Check an answer against the open paper or recording</span></h2>
+        <p><span data-copy="ja">論文の「質問」で実験の参加人数や目的を尋ねると、該当する実験の段落を参照できます。録音履歴の「質問」で決定の理由を聞き返すと、別の音声チャンネルで交わされた前後の発話も探します。回答の下の引用を選ぶと、論文の段落や時刻付きの発話を開けます。回答を保留した場合も、根拠候補に表示された抜粋を選ぶと、該当する段落や発話に移動できます。Askと資料内の「質問」は引き続き実験的な機能です。</span><span data-copy="en">In a paper’s Questions panel, ask about the number of participants or the purpose of an experiment to find the relevant passage. In a saved recording, ask a follow-up about the reason for a decision. The search includes nearby remarks from the other audio channel. Select a quotation below an answer to open the passage or timestamped remark. If kAIgi cannot answer, select an excerpt under Evidence candidates to open the original passage or remark. Ask and source Questions remain experimental.</span></p>
+      </div></section>
+      <section class="policy-section"><div class="narrow policy-copy">
+        <h2><span data-copy="ja">中断した録音の続きを文字起こしする</span><span data-copy="en">Recover speech from an interrupted recording</span></h2>
+        <p><span data-copy="ja">録音中も認識が終わった発話を順次保存します。録音が中断したときは、履歴で保存できた発話を確認できます。音声が残っていれば、同じ録音で文字起こしを再試行できます。録音内の時刻との対応が失われた音声も、ファイルごとに再生できます。マイクとシステム音声の発話が重なっていても、片方だけを再生すると、その音声の発話が強調されます。</span><span data-copy="en">kAIgi saves completed portions of the transcript during recording. After an interruption, open the recording in History to see the speech saved so far. If audio is still available, you can retry transcription in that recording. Each audio file can also be played on its own if its position on the recording timeline is unknown. When microphone and system audio overlap, playing just one track highlights the speech on that track.</span></p>
+      </div></section>
+      <section class="policy-section"><div class="narrow policy-copy">
+        <h2><span data-copy="ja">CLIで見つけた箇所を読み直す</span><span data-copy="en">Reopen a passage found with the CLI</span></h2>
+        <p><span data-copy="ja">CLIの <code>kaigi context</code> で検索対象を収録、論文、または特定の1件に絞れます。論文はTextのプロジェクトでも絞れます。<code>--view references</code> を付けると短い抜粋と読み直し用のコマンドが返ります。元の資料の版が一致する限り、別のエージェントも同じ発話や段落を開けます。</span><span data-copy="en">Use <code>kaigi context</code> to search recordings, papers, or a single source. You can also limit paper searches to a Text project. Add <code>--view references</code> to get short excerpts and commands to read them again. Another agent can reopen the same remark or paragraph as long as the source revision still matches.</span></p>
+      </div></section>
+      <section class="policy-section"><div class="narrow policy-copy">
+        <h2><span data-copy="ja">アップデートの確認範囲</span><span data-copy="en">Update verification</span></h2>
+        <p><span data-copy="ja">この版では、Sparkleを使った旧版からの実機更新は未検証です。</span><span data-copy="en">Updating an earlier installation through Sparkle has not been tested on a Mac for this release.</span></p>
+      </div></section>
+    </main>
+    <footer class="site-footer product-footer">
+      <a class="brand" href="../index.html">kAIgi</a>
+      <nav class="footer-links" aria-label="サイト情報" data-label-ja="サイト情報" data-label-en="Footer">
+        <a href="../agent-skills.html">CLI / Skills</a>
+        <a href="../privacy.html"><span data-copy="ja">プライバシー</span><span data-copy="en">Privacy</span></a>
+        <a href="../release-notes/index.html"><span data-copy="ja">更新履歴</span><span data-copy="en">Release notes</span></a>
+        <a href="https://github.com/keigo1110/kAIgi-download">GitHub</a>
+      </nav>
+      <p>© 2026 kAIgi</p>
+    </footer>
+  </body>
+</html>
