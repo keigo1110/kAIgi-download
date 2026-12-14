@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja" data-language="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>kAIgi 0.7.7 - リリースノート</title>
+    <meta name="description" content="Askで会議の発言と論文の抜粋を比較できます。CLIから図表を探し、論文の引用関係をたどれるようになりました。">
+    <meta name="robots" content="noindex,follow">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" href="../assets/app-icon-180.png">
+    <script src="../site-preload.js"></script>
+    <link rel="stylesheet" href="../styles.css?v=20261126f">
+    <link rel="stylesheet" href="../feature.styles.css?v=20261126f">
+    <script defer src="../site.js?v=20261126f"></script>
+  </head>
+  <body class="reference-page" data-language="ja" data-title-ja="kAIgi 0.7.7 - リリースノート" data-title-en="kAIgi 0.7.7 - Release notes">
+    <a class="skip-link" href="#main-content"><span data-copy="ja">本文へ移動</span><span data-copy="en">Skip to content</span></a>
+    <header class="site-header product-header">
+      <a class="brand" href="../index.html" aria-label="kAIgi"><img src="../assets/app-icon-180.png" alt="" width="32" height="32"><span>kAIgi</span></a>
+      <nav class="site-nav" aria-label="機能紹介" data-label-ja="機能紹介" data-label-en="Navigation">
+        <a href="../recording.html"><span data-copy="ja">収録</span><span data-copy="en">Recording</span></a>
+        <a href="../reading.html"><span data-copy="ja">論文・資料</span><span data-copy="en">Reading</span></a>
+        <a href="../ask.html">Ask</a>
+        <a href="../ai.html"><span data-copy="ja">AI連携</span><span data-copy="en">AI integrations</span></a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="表示言語" data-label-ja="表示言語" data-label-en="Language">
+          <button type="button" data-language-option="ja" lang="ja" aria-label="JA · 日本語" aria-pressed="true">JA</button>
+          <button type="button" data-language-option="en" lang="en" aria-label="EN · English" aria-pressed="false">EN</button>
+        </div>
+        <a class="header-download" href="https://github.com/keigo1110/kAIgi-download/releases/latest/download/kAIgi.dmg"><span data-copy="ja">ダウンロード</span><span data-copy="en">Download</span></a>
+      </div>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <section class="policy-hero"><div class="narrow">
+        <p class="eyebrow">Version 0.7.7 · Build 75</p>
+        <h1><span data-copy="ja">リリースノート</span><span data-copy="en">Release notes</span></h1>
+      </div></section>
+      <section class="policy-section"><div class="narrow policy-copy">
+        <h2><span data-copy="ja">Askで検索結果を見比べる</span><span data-copy="en">Compare sources in Ask</span></h2>
+        <p><span data-copy="ja">Askの音声入力中は、マイクの音量と認識中の文章が表示されます。「停止して確認」で文章を編集できます。すぐに検索するときは、話し終えたらそのまま送信ボタンを押してください。</span><span data-copy="en">Watch the microphone level and live transcript as you dictate in Ask. Choose Stop &amp; review to edit your words, or press Send as soon as you finish speaking.</span></p>
+        <p><span data-copy="ja">ファイル名や正確な言葉が思い出せないときは、覚えている場面や目的を伝えてください。意味検索の準備ができていれば、言い回しの違う発言や文章も探せます。複数の箇所が見つかると、段落や発言を読み比べて、最初に開く箇所を選びます。</span><span data-copy="en">Describe a scene or a goal if you cannot recall the exact words or filename. When semantic search is ready, Ask can find passages that use different wording. When several passages match, Ask compares paragraphs or speech segments to choose where to open the source.</span></p>
+        <p><span data-copy="ja">たとえば会議で決まったことを探すとき、提案が出た箇所と、その後に採否を決めた箇所を比べます。候補が見つかると、Askが該当箇所を絞り込んでいる間にも、原文を開いて読めます。</span><span data-copy="en">When you look for a meeting decision, Ask compares the original proposal with later remarks about whether it was adopted. You can start reading a match while Ask narrows down the passage.</span></p>
+        <p><span data-copy="ja">「無料になったんだっけ？」と聞いたときは、何についてのやり取りかを確認してから返答を探します。「有料のままです」のように、記憶を訂正する発言も候補になります。同じ録音でも、時刻の離れた「はい」を直後の返答として扱わないようにしました。</span><span data-copy="en">If you ask whether a service became free, Ask checks which service the exchange is about. A reply that there is still a fee can also answer your question. Ask now checks distant remarks separately so a later “yes” does not stand in for an immediate reply.</span></p>
+        <p><span data-copy="ja">端末内の生成モデルを使えるときは、日本語の質問を英語でも検索します。質問と英訳の両方に合う一節を探すので、論文の専門用語を思い出せないときにも手がかりを見つけやすくなりました。図を添えて検索するときは、図の説明にある言葉を添えると、同じ論文の中で似た図を見分ける手がかりになります。</span><span data-copy="en">When the on-device generative model is available, Ask can also search in English from a Japanese question. It looks for passages that fit both phrasings, even when you can’t recall a paper’s technical terms. When searching with an image, add a phrase from the caption to distinguish similar figures in one paper.</span></p>
+        <p><span data-copy="ja">候補を選ぶと、Askの中で論文の該当ページや発言の前後を確認できます。録音が残っていれば、「発言を再生」でその部分を聴けます。「元を開く」で資料に移動します。検索中に開いた箇所が結果に残っていれば、順位が変わってもそのまま読み続けられます。</span><span data-copy="en">Select a result to preview a paper page or read the surrounding conversation in Ask. Choose Play passage to hear available audio, or Open source to visit the original. If the passage you opened is still available in the results, you can keep reading it as the ranking changes.</span></p>
+        <p><span data-copy="ja">候補にフォーカスがあるときは、上下の矢印キーで資料を切り替え、左右で同じ資料の該当箇所をたどれます。最初に開くのは質問に最も近い箇所です。そこから録音は時刻順、論文はページ順に移動できます。</span><span data-copy="en">With a result focused, press Up or Down to switch sources and Left or Right to browse matches in the same source. Start at the top match, then move through a recording by time or a paper by page.</span></p>
+        <p><span data-copy="ja">接続フォルダのHTMLは、見出しや箇条書き、表を保って表示します。MarkdownやCSVも、該当する段落や行を確認できます。</span><span data-copy="en">Preview HTML from connected folders with headings, lists and tables. Check the matching paragraph in Markdown or the matching row in CSV files.</span></p>
+        <p><span data-copy="ja">最新の候補で「この箇所に近い資料」を押すと、最初の質問と今読んでいる一節から、ほかの資料を探せます。「候補から外す」で資料を一覧から外し、「除外を解除」で戻せます。同じ会話で候補を開き直すと、最後に読んだ箇所に戻れます。</span><span data-copy="en">Choose Find similar passages in the latest preview to search other sources using your question and the passage you are reading. Exclude source hides a result until you clear exclusions. Return to a source in the same conversation to resume at the passage you last viewed.</span></p>
+        <p><span data-copy="ja">録音や論文の候補の「…」から「Recallで探す」を選ぶと、選んだ箇所を連想の起点に追加できます。入力中の言葉や、すでに選んだ起点も残ります。Recallでは、枝を選ぶと起点からの経路が浮かび上がり、右側で関係の提案と添付資料を確認できます。</span><span data-copy="en">Choose Explore in Recall from a recording or paper’s menu to add that passage as a starting point. Recall keeps your other starting points and any words you are still typing. Select a branch to trace its path and inspect the proposed connection and any attachments on the right.</span></p>
+        <p><span data-copy="ja">一覧には資料名と手がかりになる短い一節が並びます。同じ資料で複数の箇所が見つかったときは、「2箇所」などの件数から読みたい箇所を選べます。候補の「…」から「詳細」を選ぶと、長めの抜粋や選定理由があれば表示します。質問の横の鉛筆で文章を編集し、「この会話」から以前の結果に戻れます。Askと資料内の「質問」は引き続き実験的な機能です。</span><span data-copy="en">Scan titles and short excerpts in the list. When a source has several matches, choose a passage from the hit count. Choose Details from the ellipsis menu for a longer excerpt and the reason for the match when available. Use the pencil to edit a question or This conversation to revisit earlier results. Ask and source-specific Questions remain experimental.</span></p>
+      </div></section>
+      <section class="policy-section"><div class="narrow policy-copy">
+        <h2><span data-copy="ja">資料を開く、読む、収録する</span><span data-copy="en">Navigate the library and recordings</span></h2>
+        <p><span data-copy="ja">ライブラリと収録では、プロジェクト名やフォルダのアイコンをつかんで行を並べ替えられます。クリックで開閉し、右端の「…」で設定を開きます。ライブラリではプロジェクトの開閉がクリックにすばやく反応するようになり、先頭の項目を開閉したときに一覧が上下に跳ねる問題も修正しました。</span><span data-copy="en">In Library and Recordings, drag the project name or folder icon to reorder the row. Click to expand or collapse it and use the ellipsis on the right for settings. Projects in Library respond more quickly to clicks. Opening or closing the first project keeps the list in place.</span></p>
+        <p><span data-copy="ja">ライブラリのアドレス欄を上部の空き幅に合わせて広げました。論文の図表、参考文献、引用グラフを広い画面で確認できます。収録では文字起こしの枠内にあるボタンで、集中表示と通常表示を切り替えられます。</span><span data-copy="en">The library address field fills the available header space. Review figures, references and a larger citation graph in the reader. In Recordings, use the same button in the transcript pane to enter and leave focus mode.</span></p>
+      </div></section>
+      <section class="policy-section"><div class="narrow policy-copy">
+        <h2><span data-copy="ja">AIから発言や図表の原文をたどる</span><span data-copy="en">Follow a result back to its source</span></h2>
+        <p><span data-copy="ja">CLIの kaigi ask は、保存した録音と論文をMac上で語句検索します。AIは結果に付いたコマンドで、発言の前後、現在の文字起こしと一致する議論ログ、図表が載ったページを確認できます。回答文は呼び出し側のAIが作ります。録音の開始や削除はアプリで操作してください。</span><span data-copy="en">The kaigi ask command searches saved transcripts and papers locally by keyword. Follow-up commands let an agent read nearby utterances, inspect a discussion log that matches the current transcript and retrieve pages containing figures or tables. The calling agent writes the answer. Recording and deletion stay in the app.</span></p>
+        <p><span data-copy="ja">CLIの読み取り対象から音声ファイルを除外した場合に、圧縮や復旧で拡張子が変わると、文字起こしや議論ログを読み取れてしまう問題を修正しました。</span><span data-copy="en">Fixed an issue that could let the CLI read a transcript or discussion log after compression or recovery changed the file extension of an excluded audio track.</span></p>
+      </div></section>
+      <section class="policy-section"><div class="narrow policy-copy">
+        <h2><span data-copy="ja">論文を起点に引用関係をたどる</span><span data-copy="en">Explore citations from one paper</span></h2>
+        <p><span data-copy="ja">CLIの documents citation-graph は、DOI、arXiv ID、OpenAlexの文献IDを使ってOpenAlexに問い合わせます。候補を選ぶと、その論文を起点にさらに引用をたどれます。被引用数と一覧の範囲は取得時のデータによります。documents lookup を実行すると、指定した論文名をCrossrefに送信します。通常の検索や参考文献の一覧表示では、これらの問い合わせは行いません。</span><span data-copy="en">Run documents citation-graph with a DOI, arXiv ID or OpenAlex work ID to query OpenAlex. Choose a neighbor to explore its citations. Counts and coverage depend on the provider at retrieval time. The separate documents lookup command sends the supplied title to Crossref. Local searches and reference lists do not trigger either lookup.</span></p>
+        <p><span data-copy="ja">引用グラフで論文名が欠けていても、同じ論文の別の引用情報に名前があれば補います。論文名が分からない場合は、CLIが文献IDをタイトル検索の候補として出さないようにしました。</span><span data-copy="en">The graph fills in missing titles when another citation identifies the same work. The CLI no longer suggests a title search for a work ID.</span></p>
+      </div></section>
+      <section class="policy-section"><div class="narrow policy-copy">
+        <h2><span data-copy="ja">アップデートの確認範囲</span><span data-copy="en">Update verification</span></h2>
+        <p><span data-copy="ja">この版では、Sparkleを使った旧版からの実機更新は未検証です。</span><span data-copy="en">Updating an earlier installation through Sparkle has not been tested on a Mac for this release.</span></p>
+      </div></section>
+    </main>
+    <footer class="site-footer product-footer">
+      <a class="brand" href="../index.html">kAIgi</a>
+      <nav class="footer-links" aria-label="サイト情報" data-label-ja="サイト情報" data-label-en="Footer">
+        <a href="../agent-skills.html">CLI / Skills</a>
+        <a href="../privacy.html"><span data-copy="ja">プライバシー</span><span data-copy="en">Privacy</span></a>
+        <a href="../release-notes/index.html"><span data-copy="ja">更新履歴</span><span data-copy="en">Release notes</span></a>
+        <a href="https://github.com/keigo1110/kAIgi-download">GitHub</a>
+      </nav>
+      <p>© 2026 kAIgi</p>
+    </footer>
+  </body>
+</html>
