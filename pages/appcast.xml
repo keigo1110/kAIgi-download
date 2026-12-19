@@ -3,17 +3,17 @@
     <channel>
         <title>kAIgi Updates</title>
         <item>
-            <title>kAIgi 0.7.7</title>
-            <pubDate>Mon, 14 Dec 2026 18:11:03 +0900</pubDate>
-            <sparkle:version>75</sparkle:version>
-            <sparkle:shortVersionString>0.7.7</sparkle:shortVersionString>
+            <title>kAIgi 0.7.8</title>
+            <pubDate>Sat, 19 Dec 2026 20:42:13 +0900</pubDate>
+            <sparkle:version>76</sparkle:version>
+            <sparkle:shortVersionString>0.7.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink>https://keigo1110.github.io/kAIgi-download/release-notes/v0.7.7.html</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/keigo1110/kAIgi-download/releases/download/v0.7.7/kAIgi-0.7.7.dmg" length="324423678" type="application/octet-stream" sparkle:edSignature="hjLSPgK2yPOkA8dc/5GOCsfPCVPsumaSS81GYDZ+klPNM1wf6BLEiICvjmbvonVfVBKht7iONmzUFSMmeZmDDA==" />
+            <sparkle:releaseNotesLink>https://keigo1110.github.io/kAIgi-download/release-notes/v0.7.8.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/keigo1110/kAIgi-download/releases/download/v0.7.8/kAIgi-0.7.8.dmg" length="336480293" type="application/octet-stream" sparkle:edSignature="Cnur1uUpmHq/cXpDzFEAaxCpl8bElw3MSNnkBbb0OOUNwhQkY6rMfUOgjDn/IyD2UJHDZ988gjBePAJUBOCkBw==" />
         </item>
     <description>Latest kAIgi macOS releases.</description><language>ja</language><link>https://keigo1110.github.io/kAIgi-download/</link></channel>
 </rss><!-- sparkle-signatures:
-edSignature: HGaE87qcfFsQbJDtOZOPlFthk1HlB16GyvNQD1vrk/uY4Viq2h2Cs6trrAOSaEu+8Q8D6vCtv7cNsr22Duu6CQ==
+edSignature: W3Yx+QGf7Div5axJrCl3IcUYjQvLV3pUQGYEmQwmJ/ihliHc5XdYd6dcgcuPbLiuvAIQrm+ZrOPMMY0WZbk3Cw==
 length: 1161
 -->
